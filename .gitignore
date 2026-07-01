@@ -1,0 +1,24 @@
+# Entornos virtuales y dependencias
+.venv/
+venv/
+ENV/
+env/
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.suo
+
+# Archivos de configuración locales y secretos
+.env
+.env*.local
+
+# Node.js
+node_modules/
+dist/
+build/
