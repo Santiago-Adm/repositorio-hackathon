@@ -22,3 +22,8 @@ env/
 node_modules/
 dist/
 build/
+
+# Archivos que no deberian subirse
+.claude
+.orquestador
+prompts
